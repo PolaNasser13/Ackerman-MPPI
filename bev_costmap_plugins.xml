@@ -1,0 +1,6 @@
+<library path="bev_layer">
+  <class type="MPPI_Ackerman::BevLayer"
+         base_class_type="nav2_costmap_2d::Layer">
+    <description>BEV lane segmentation costmap layer for Nav2</description>
+  </class>
+</library>
